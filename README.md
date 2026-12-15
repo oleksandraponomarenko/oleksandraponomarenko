@@ -26,6 +26,20 @@ The lab has an approved roadmap and documented requirements. The local deploymen
 - **[Adaptation evaluation](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/blob/HEAD/evidence/adaptation-evaluation-plan.md)** — Compare baseline and adapted configurations on the same tasks using the same criteria. Repeat the comparison after replacing the underlying model.
 - **[Regression diagnosis](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/blob/HEAD/cases/case-003.md)** — Give the owner control over updates. Record versions and configuration, compare a suspect state with a known-good baseline, rerun a small set of behavioral checks, and support rollback where feasible.
 
+### Memory Atlas
+
+Memory Atlas is part of my broader research into personalized local AI systems.
+
+I am investigating how an individual's accumulated interaction history can inform the design of persistent, portable, and user-controlled contextual memory.
+
+The research explores three related questions:
+
+- What information should persist across sessions?
+- How can a user inspect, correct, and control that information?
+- How can contextual continuity be preserved when the underlying model changes?
+
+This work informs the memory and adaptation architecture planned for Local LLM Lab.
+
 ## Models, tools & methods
 
 - **Conversational models and assistants** — OpenAI GPT models via ChatGPT, Anthropic Claude, Google Gemini, xAI Grok, and Microsoft Copilot.
@@ -33,6 +47,22 @@ The lab has an approved roadmap and documented requirements. The local deploymen
 - **Project memory and tooling** — Git, GitHub, Markdown, CSV, Visual Studio Code, and agent-written Python utilities.
 - **Behavioral evaluation** — scope and authorization boundaries, handling of uncertainty, transfer of corrections across contexts, and the human effort required to recover from errors.
 - **Clinical data and reporting** — CTMS, EDC, Excel, SharePoint, and Microsoft 365 for cross-system analysis, monthly KPI reporting, and quality review.
+
+### The Digital Amanuensis — Human–AI Collaboration in Practice
+
+I conducted a retrospective study of my collaboration with AI assistants during the development of a literary manuscript, spanning May–November 2026.
+
+| Selected conversations | Messages | Active days | Text tokens |
+|:---:|:---:|:---:|:---:|
+| 15 | 3,495 | 44 | 2.03M |
+
+The study examines delegation, dictation, narrative continuity, research assistance, editorial decisions, and manuscript version management.
+
+A document-level comparison confirmed that eleven separate sections accounted for all 3,180 nonempty body paragraphs of one assembled draft, in sequence and without gaps.
+
+The research also examines how an author maintains creative control while working intensively with generative AI.
+
+*Retrospective case study. Manuscript in progress. Private source material.*
 
 ## Field studies
 
@@ -53,6 +83,10 @@ After partial treatment, rinsing, and airing, I found the scent acceptable and s
 I trained in histology at Taras Shevchenko National University of Kyiv (Master of Natural Sciences) and have 17+ years of experience in clinical research. My work has included international audits and oversight of two sites that passed FDA inspections.
 
 As a Project Lead / Project Analyst at ICON plc, I consolidate data across clinical systems, prepare monthly KPI reports for project managers and oversight directors, and review monitoring reports for quality. I also serve as my department’s subject matter expert for AI adoption and gave two internal presentations in 2026.
+
+My experience in clinical research shapes how I approach AI systems. I bring the same attention to traceability, evidence quality, protocol adherence, exception handling, and the distinction between a reported outcome and a verified result.
+
+I apply these principles to human–agent collaboration, particularly when agents operate across tools, sessions, and organizational boundaries.
 
 [Competencies and supporting evidence](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/tree/HEAD/competencies) 
 
