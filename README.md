@@ -66,6 +66,10 @@ The research also examines how an author maintains creative control while workin
 
 ## Field studies
 
+### [Organizing and Searching ChatGPT Archives — The Maltese Index](https://github.com/oleksandraponomarenko/the-maltese-index)
+
+How do you find one small dog across 134 conversation threads? I tested a local workflow that combines image recognition with clues from nearby messages. In a second search, I reviewed 276 images and found 18 additional photographs of Emily that the dog detector had missed.
+
 ### [Agent Workflow Field Notes](https://github.com/oleksandraponomarenko/agent-workflow-field-notes)
 
 I document what happens when an agent receives a real assignment. A one-time file reorganization and a recurring inbox workflow raise a deceptively tricky question. Which permissions carry over to the next run?
