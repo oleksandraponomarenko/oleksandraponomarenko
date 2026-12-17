@@ -7,6 +7,26 @@ I design workflows for AI agents from different providers. My first test of a ha
 
 I work on that question in [Local LLM Lab](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase), an independent research project. I direct two agents, define the acceptance criteria, and decide when the evidence supports closing a task. The agents contribute research, documentation, and code.
 
+## ARIG Lab research programme
+
+I study how agents act on instructions, how they retrieve relevant information, and how they adapt to the person they work with. This map tracks the projects as they develop.
+
+```mermaid
+flowchart TD
+    A["ARIG Lab · Research Programme"]
+    A --> B["Agent Behaviour"]
+    A --> C["Memory & Retrieval"]
+    A --> D["Contextual Adaptation"]
+    B --> E["R1 · Synthetic Agent Lab"]
+    B --> F["R2 · Authorization Boundaries"]
+    B --> G["R3 · Cross-Agent Propagation"]
+    C --> H["Atlas · In progress"]
+    C --> I["Maltese Index · In progress"]
+    D --> J["Grey Crow · Private repository"]
+```
+
+The three simulators (R1–R3) and [Memory Atlas](#memory-atlas) are in private repositories. [The Maltese Index](https://github.com/oleksandraponomarenko/the-maltese-index) is public and ongoing.
+
 ## How the lab works
 
 | Design decision | What it changes |
