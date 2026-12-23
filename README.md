@@ -94,6 +94,12 @@ How do you find one small dog across 134 conversation threads? I tested a local 
 
 I document what happens when an agent receives a real assignment. A one-time file reorganization and a recurring inbox workflow raise a deceptively tricky question. Which permissions carry over to the next run?
 
+### [Budget Workflow](https://github.com/oleksandraponomarenko/budget-workflow)
+
+I designed a recurring workflow for planning, reconciling, and reviewing a budget with AI assistance. The case study shows how I set the rules, reviewed the agent’s analysis, and made the decisions.
+
+[Open the Excel demo workbook](https://github.com/oleksandraponomarenko/budget-workflow/blob/main/Beyond-the-Spreadsheet.xlsx) with six months of synthetic data.
+
 ### [The Seminalis Incident — A Single-Jacket Field Study](https://github.com/oleksandraponomarenko/the-seminalis-incident)
 
 One jacket. Six months of persistent perfume. A surprisingly good reason to define a stopping rule.
