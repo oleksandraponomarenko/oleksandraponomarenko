@@ -5,7 +5,7 @@ Kyiv, Ukraine
 
 I design workflows for AI agents from different providers. My first test of a handover is simple. **Can a new agent reconstruct the task, identify the decisions already made, and tell me what still needs verification without reading the original conversation?**
 
-I work on that question in [Local LLM Lab](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase), an independent research project. I direct two agents, define the acceptance criteria, and decide when the evidence supports closing a task. The agents contribute research, documentation, and code.
+I work on that question in [Local LLM Lab](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase), an independent research project. I direct two agents, define the acceptance criteria, and decide when the evidence supports closing a task. I lead the design, development, evaluation, and governance of multi-agent research workflows, using AI coding agents for implementation, independent review, and verification.
 
 ## ARIG Lab research programme
 
@@ -64,7 +64,7 @@ This work informs the memory and adaptation architecture planned for Local LLM L
 
 - **Conversational models and assistants** — OpenAI GPT models via ChatGPT, Anthropic Claude, Google Gemini, xAI Grok, and Microsoft Copilot.
 - **Coding agents** — OpenAI Codex and Claude Code for repository tasks, implementation, documentation, and independent review.
-- **Project memory and tooling** — Git, GitHub, Markdown, CSV, Visual Studio Code, and agent-written Python utilities.
+- **Project memory and tooling** — Git, GitHub, branch-based development, pull requests, Markdown, CSV, Visual Studio Code, and Python-based research and validation utilities.
 - **Behavioral evaluation** — scope and authorization boundaries, handling of uncertainty, transfer of corrections across contexts, and the human effort required to recover from errors.
 - **Clinical data and reporting** — CTMS, EDC, Excel, SharePoint, and Microsoft 365 for cross-system analysis, monthly KPI reporting, and quality review.
 
