@@ -20,16 +20,21 @@ I define the research questions, set acceptance criteria and decide when the evi
 
 ```mermaid
 flowchart LR
-    O["Oleksandra Ponomarenko"] --> R["AI research"]
-    O --> E["Agent engineering"]
-    O --> H["Human–AI collaboration"]
-    O --> A["Analytics and field studies"]
+    O["Repository Map"] --> R["AI Research"]
+    O --> E["Agent Engineering"]
+    O --> H["Human–AI Collaboration"]
+    O --> A["Analytics and Field Studies"]
     R --> L["01 · ARIG Lab"]
+    L --> R1["R1 · Synthetic Agent Lab"]
+    L --> R2["R2 · Authorization Boundaries"]
+    L --> R3["R3 · Cross-Agent Propagation"]
+    L --> AT["Memory Atlas · In progress"]
+    L --> MI["04 · The Maltese Index · Completed"]
+    L --> GC["Grey Crow · Private"]
     E --> L
-    E --> W["Workflow design, governance and cross-review"]
+    E --> W["Governance and cross-review"]
     H --> D["02 · The Digital Amanuensis"]
     H --> B["03 · Budget Workflow"]
-    A --> M["04 · The Maltese Index"]
     A --> S["05 · The Seminalis Incident"]
     classDef owner fill:#15394a,color:#ffffff,stroke:#15394a
     classDef direction fill:#177973,color:#ffffff,stroke:#103b42
@@ -37,42 +42,21 @@ flowchart LR
     classDef method fill:#e4e7dd,color:#103b42,stroke:#8fa9a0
     class O owner
     class R,E,H,A direction
-    class L,D,B,M,S project
-    class W method
+    class L,D,B,MI,S project
+    class W,R1,R2,R3,AT,GC method
 ```
 
 ## 01 · ARIG Lab
 
+| [17 prototype investigations](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase#counting-notes) | [10 model variants](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase#counting-notes) | [349 software tests passed](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase#counting-notes) |
+|:---:|:---:|:---:|
+| [800 arithmetic evaluations](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/blob/main/evidence/2026-12-24-lab-progress.md#how-much-of-a-jump-depends-on-the-metric) | [7 retrieval methods](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/blob/main/evidence/2026-12-24-lab-progress.md#what-did-memory-add) | [128 scored dialogues](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/blob/main/evidence/2026-12-24-lab-progress.md#did-the-adapter-earn-a-deployment-recommendation) |
+
 Can I correct one behaviour without changing how an assistant responds to unrelated requests? In my independent research programme, I test how agents follow instructions, retrieve information and adapt to a user.
 
-By 24 December 2026, the lab had a working cloud prototype and controlled pilots. The [public research summary](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase#counting-notes) covers 17 prototype investigations, 10 model variants and 349 passing software tests across two macOS suites. In the adapter pilot, no condition passed more than 4 of 16 held-out cases. The results did not support a deployment recommendation.
-
-<details>
-<summary>Research map and project status</summary>
-
-```mermaid
-flowchart LR
-    L["ARIG Lab"] --> B["Agent behaviour"]
-    L --> M["Memory and retrieval"]
-    L --> A["Contextual adaptation"]
-    B --> R["R1 · Synthetic Agent Lab"]
-    B --> S["R2 · Authorization Boundaries"]
-    B --> T["R3 · Cross-Agent Propagation"]
-    M --> H["Memory Atlas · In progress"]
-    M --> I["04 · Maltese Index · Completed"]
-    A --> G["Grey Crow · Private"]
-    classDef root fill:#15394a,color:#fff,stroke:#15394a
-    classDef area fill:#177973,color:#fff,stroke:#103b42
-    classDef study fill:#e4e7dd,color:#103b42,stroke:#8fa9a0
-    class L root
-    class B,M,A area
-    class R,S,T,H,G study
-    style I fill:#f4c36d,color:#103b42,stroke:#b58031
-```
+By 24 December 2026, the lab had a working cloud prototype and controlled pilots. In the adapter pilot, no condition passed more than 4 of 16 held-out cases. The results did not support a deployment recommendation.
 
 The R1–R3 simulators and [Memory Atlas](#memory-atlas) remain private. [The Maltese Index](https://github.com/oleksandraponomarenko/the-maltese-index) is a completed public study.
-
-</details>
 
 ### How the lab works
 
