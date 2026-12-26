@@ -1,33 +1,80 @@
 # Oleksandra Ponomarenko
 
-**Multi-agent workflows · LLM evaluation · Research design · Clinical analytics**  
+**AI Agent Engineering · Human–AI Collaboration · LLM Evaluation · Research Design · Analytics**
+
 Kyiv, Ukraine
 
-I design workflows for AI agents from different providers. My first test of a handover is simple. **Can a new agent reconstruct the task, identify the decisions already made, and tell me what still needs verification without reading the original conversation?**
+I design and direct workflows for AI agents across model families. My first test of a handover is simple. **Can a new agent reconstruct the task, identify the decisions already made and tell me what still needs verification without reading the original conversation?**
 
-I work on that question in [Local LLM Lab](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase), an independent research project. I direct two agents, define the acceptance criteria, and decide when the evidence supports closing a task. I lead the design, development, evaluation, and governance of multi-agent research workflows, using AI coding agents for implementation, independent review, and verification.
+I define the research questions, set acceptance criteria and decide when the evidence supports closing a task. I use agents for implementation, independent review and verification.
 
-## ARIG Lab research programme
+## Explore the portfolio
 
-I study how agents act on instructions, how they retrieve relevant information, and how they adapt to the person they work with. This map tracks the projects as they develop.
+| No. | Project | Status | Explore |
+|:---:|---|---|---|
+| 01 | [ARIG Lab](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase) | Active research | [Prototype and pilot results](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/blob/main/evidence/2026-12-24-lab-progress.md) |
+| 02 | [The Digital Amanuensis](https://github.com/oleksandraponomarenko/the-digital-amanuensis) | Completed study | [Live dashboard](https://oleksandraponomarenko.github.io/the-digital-amanuensis/dashboard/) · [PDF](https://github.com/oleksandraponomarenko/the-digital-amanuensis/blob/main/assets/brief-v2.pdf) |
+| 03 | [Budget Workflow](https://github.com/oleksandraponomarenko/budget-workflow) | Ongoing | [Live field guide](https://oleksandraponomarenko.github.io/budget-workflow/Field-guide.html) · [Excel workbook](https://github.com/oleksandraponomarenko/budget-workflow/blob/main/Beyond-the-Spreadsheet.xlsx) |
+| 04 | [The Maltese Index](https://github.com/oleksandraponomarenko/the-maltese-index) | Completed | [Emily in Frame](https://github.com/oleksandraponomarenko/the-maltese-index/blob/main/assets/emily-in-frame.png) |
+| 05 | [The Seminalis Incident](https://github.com/oleksandraponomarenko/the-seminalis-incident) | Completed | [Field study](https://github.com/oleksandraponomarenko/the-seminalis-incident#readme) |
 
 ```mermaid
-flowchart TD
-    A["ARIG Lab · Research Programme"]
-    A --> B["Agent Behaviour"]
-    A --> C["Memory & Retrieval"]
-    A --> D["Contextual Adaptation"]
-    B --> E["R1 · Synthetic Agent Lab"]
-    B --> F["R2 · Authorization Boundaries"]
-    B --> G["R3 · Cross-Agent Propagation"]
-    C --> H["Atlas · In progress"]
-    C --> I["Maltese Index · In progress"]
-    D --> J["Grey Crow · Private repository"]
+flowchart LR
+    O["Oleksandra Ponomarenko"] --> R["AI research"]
+    O --> E["Agent engineering"]
+    O --> H["Human–AI collaboration"]
+    O --> A["Analytics and field studies"]
+    R --> L["01 · ARIG Lab"]
+    E --> L
+    E --> W["Workflow design, governance and cross-review"]
+    H --> D["02 · The Digital Amanuensis"]
+    H --> B["03 · Budget Workflow"]
+    A --> M["04 · The Maltese Index"]
+    A --> S["05 · The Seminalis Incident"]
+    classDef owner fill:#15394a,color:#ffffff,stroke:#15394a
+    classDef direction fill:#177973,color:#ffffff,stroke:#103b42
+    classDef project fill:#f4c36d,color:#103b42,stroke:#b58031
+    classDef method fill:#e4e7dd,color:#103b42,stroke:#8fa9a0
+    class O owner
+    class R,E,H,A direction
+    class L,D,B,M,S project
+    class W method
 ```
 
-The three simulators (R1–R3) and [Memory Atlas](#memory-atlas) are in private repositories. [The Maltese Index](https://github.com/oleksandraponomarenko/the-maltese-index) is public and ongoing.
+## 01 · ARIG Lab
 
-## How the lab works
+Can I correct one behaviour without changing how an assistant responds to unrelated requests? In my independent research programme, I test how agents follow instructions, retrieve information and adapt to a user.
+
+By 24 December 2026, the lab had a working cloud prototype and controlled pilots. The [public research summary](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase#counting-notes) covers 17 prototype investigations, 10 model variants and 349 passing software tests across two macOS suites. In the adapter pilot, no condition passed more than 4 of 16 held-out cases. The results did not support a deployment recommendation.
+
+<details>
+<summary>Research map and project status</summary>
+
+```mermaid
+flowchart LR
+    L["ARIG Lab"] --> B["Agent behaviour"]
+    L --> M["Memory and retrieval"]
+    L --> A["Contextual adaptation"]
+    B --> R["R1 · Synthetic Agent Lab"]
+    B --> S["R2 · Authorization Boundaries"]
+    B --> T["R3 · Cross-Agent Propagation"]
+    M --> H["Memory Atlas · In progress"]
+    M --> I["04 · Maltese Index · Completed"]
+    A --> G["Grey Crow · Private"]
+    classDef root fill:#15394a,color:#fff,stroke:#15394a
+    classDef area fill:#177973,color:#fff,stroke:#103b42
+    classDef study fill:#e4e7dd,color:#103b42,stroke:#8fa9a0
+    class L root
+    class B,M,A area
+    class R,S,T,H,G study
+    style I fill:#f4c36d,color:#103b42,stroke:#b58031
+```
+
+The R1–R3 simulators and [Memory Atlas](#memory-atlas) remain private. [The Maltese Index](https://github.com/oleksandraponomarenko/the-maltese-index) is a completed public study.
+
+</details>
+
+### How the lab works
 
 | Design decision | What it changes |
 | --- | --- |
@@ -37,11 +84,11 @@ The three simulators (R1–R3) and [Memory Atlas](#memory-atlas) are in private 
 
 One early [roadmap review](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/blob/HEAD/cases/case-001.md) exposed a problem. The plan described the work ahead but left out both the starting state and the target. I sent it back for a rebuild and commissioned an independent review before approving the revised plan.
 
-## Local LLM research
+### Local LLM research
 
 I want to find out how a local system can adapt to one person’s language, reasoning, and working habits, and how much of that adaptation survives a change of model.
 
-The lab has an approved roadmap and documented requirements. The local deployment and adaptation experiments are in the planning stage.
+Local deployment and adaptation to my own work remain open research questions.
 
 - **[Adaptation evaluation](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/blob/HEAD/evidence/adaptation-evaluation-plan.md)** — Compare baseline and adapted configurations on the same tasks using the same criteria. Repeat the comparison after replacing the underlying model.
 - **[Regression diagnosis](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/blob/HEAD/cases/case-003.md)** — Give the owner control over updates. Record versions and configuration, compare a suspect state with a known-good baseline, rerun a small set of behavioral checks, and support rollback where feasible.
@@ -58,7 +105,35 @@ The research explores three related questions:
 - How can a user inspect, correct, and control that information?
 - How can contextual continuity be preserved when the underlying model changes?
 
-This work informs the memory and adaptation architecture planned for Local LLM Lab.
+This work informs the memory and adaptation architecture under development at ARIG Lab.
+
+## 02 · The Digital Amanuensis
+
+An old passage slipped back into a revised chapter. How could I verify which version a reader would open? I studied the distinction between approving an edit and checking the delivered file in [a completed retrospective](https://github.com/oleksandraponomarenko/the-digital-amanuensis) on my novel in progress.
+
+I used ordinary chat to direct research, trace character details and review proposed revisions. The [interactive dashboard](https://oleksandraponomarenko.github.io/the-digital-amanuensis/dashboard/) covers 15 conversations, 3,495 messages, 44 active days and 2.03 million visible text tokens from May to November 2026.
+
+Joining 11 section files reproduced all 3,180 nonempty body paragraphs of Draft 5. The [evidence notes](https://github.com/oleksandraponomarenko/the-digital-amanuensis/blob/main/docs/evidence-v2.md) explain what this check established and where the delivery trail ends. The manuscript and conversations remain private.
+
+## 03 · Budget Workflow
+
+One payment at a pet shop covered two dogs in different households. Which expenses belong to each? I designed an ongoing budgeting workflow in which the assistant reconciles records and I make every purchase and payment.
+
+The [live field guide](https://oleksandraponomarenko.github.io/budget-workflow/Field-guide.html) illustrates the decisions. The [repository](https://github.com/oleksandraponomarenko/budget-workflow) includes 12 scenarios and a reusable workbook with six months of synthetic data.
+
+## 04 · The Maltese Index
+
+How do you find one small dog across 134 conversation threads? I combined image recognition with nearby text in [a completed archive study](https://github.com/oleksandraponomarenko/the-maltese-index). In a second search, I reviewed 276 distinct images. Of 29 newly identified photographs of Emily, the dog detector missed 18.
+
+[Emily in Frame](https://github.com/oleksandraponomarenko/the-maltese-index/blob/main/assets/emily-in-frame.png) shows the first search. [The follow-up](https://github.com/oleksandraponomarenko/the-maltese-index#what-the-second-search-found) explains why I looked beyond the detector’s shortlist.
+
+## 05 · The Seminalis Incident
+
+[One jacket.](https://github.com/oleksandraponomarenko/the-seminalis-incident) Six months of persistent perfume. A surprisingly good reason to define a stopping rule.
+
+After partial treatment, rinsing, and airing, I found the scent acceptable and stopped the study. The observation answered my practical question. It could tell me neither how much fragrance remained nor which step made the difference.
+
+*Study completed in November 2026. Sample size: one jacket.*
 
 ## Models, tools & methods
 
@@ -67,46 +142,6 @@ This work informs the memory and adaptation architecture planned for Local LLM L
 - **Project memory and tooling** — Git, GitHub, branch-based development, pull requests, Markdown, CSV, Visual Studio Code, and Python-based research and validation utilities.
 - **Behavioral evaluation** — scope and authorization boundaries, handling of uncertainty, transfer of corrections across contexts, and the human effort required to recover from errors.
 - **Clinical data and reporting** — CTMS, EDC, Excel, SharePoint, and Microsoft 365 for cross-system analysis, monthly KPI reporting, and quality review.
-
-### The Digital Amanuensis — Human–AI Collaboration in Practice
-
-I conducted a retrospective study of my collaboration with AI assistants during the development of a literary manuscript, spanning May–November 2026.
-
-| Selected conversations | Messages | Active days | Text tokens |
-|:---:|:---:|:---:|:---:|
-| 15 | 3,495 | 44 | 2.03M |
-
-The study examines delegation, dictation, narrative continuity, research assistance, editorial decisions, and manuscript version management.
-
-A document-level comparison confirmed that eleven separate sections accounted for all 3,180 nonempty body paragraphs of one assembled draft, in sequence and without gaps.
-
-The research also examines how an author maintains creative control while working intensively with generative AI.
-
-*Retrospective case study. Manuscript in progress. Private source material.*
-
-## Field studies
-
-### [Organizing and Searching ChatGPT Archives — The Maltese Index](https://github.com/oleksandraponomarenko/the-maltese-index)
-
-How do you find one small dog across 134 conversation threads? I tested a local workflow that combines image recognition with clues from nearby messages. In a second search, I reviewed 276 images and found 18 additional photographs of Emily that the dog detector had missed.
-
-### [Agent Workflow Field Notes](https://github.com/oleksandraponomarenko/agent-workflow-field-notes)
-
-I document what happens when an agent receives a real assignment. A one-time file reorganization and a recurring inbox workflow raise a deceptively tricky question. Which permissions carry over to the next run?
-
-### [Budget Workflow](https://github.com/oleksandraponomarenko/budget-workflow)
-
-I designed a recurring workflow for planning, reconciling, and reviewing a budget with AI assistance. The case study shows how I set the rules, reviewed the agent’s analysis, and made the decisions.
-
-[Open the Excel demo workbook](https://github.com/oleksandraponomarenko/budget-workflow/blob/main/Beyond-the-Spreadsheet.xlsx) with six months of synthetic data.
-
-### [The Seminalis Incident — A Single-Jacket Field Study](https://github.com/oleksandraponomarenko/the-seminalis-incident)
-
-One jacket. Six months of persistent perfume. A surprisingly good reason to define a stopping rule.
-
-After partial treatment, rinsing, and airing, I found the scent acceptable and stopped the study. The observation answered my practical question. It could tell me neither how much fragrance remained nor which step made the difference.
-
-*Study completed in November 2026. Sample size: one jacket.*
 
 ## Scientific & professional background
 
@@ -118,7 +153,7 @@ My experience in clinical research shapes how I approach AI systems. I bring the
 
 I apply these principles to human–agent collaboration, particularly when agents operate across tools, sessions, and organizational boundaries.
 
-[Competencies and supporting evidence](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/tree/HEAD/competencies) 
+[Competencies and supporting evidence](https://github.com/oleksandraponomarenko/ARIG-Lab-showcase/tree/HEAD/competencies)
 
 Additional materials available upon request.
 
