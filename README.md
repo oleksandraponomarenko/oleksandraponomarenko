@@ -16,7 +16,7 @@ I define the research questions, set acceptance criteria and decide when the evi
 | 02 | [The Digital Amanuensis](https://github.com/oleksandraponomarenko/the-digital-amanuensis) | Completed study | [Live dashboard](https://oleksandraponomarenko.github.io/the-digital-amanuensis/dashboard/) · [PDF](https://github.com/oleksandraponomarenko/the-digital-amanuensis/blob/main/assets/brief-v2.pdf) |
 | 03 | [Budget Workflow](https://github.com/oleksandraponomarenko/budget-workflow) | Ongoing | [Live field guide](https://oleksandraponomarenko.github.io/budget-workflow/Field-guide.html) · [Excel workbook](https://github.com/oleksandraponomarenko/budget-workflow/blob/main/Beyond-the-Spreadsheet.xlsx) |
 | 04 | [The Maltese Index](https://github.com/oleksandraponomarenko/the-maltese-index) | Completed | [Emily in Frame](https://github.com/oleksandraponomarenko/the-maltese-index/blob/main/assets/emily-in-frame.png) |
-| 05 | [The Seminalis Incident](https://github.com/oleksandraponomarenko/the-seminalis-incident) | Completed | [Field study](https://github.com/oleksandraponomarenko/the-seminalis-incident#readme) |
+| 05 | ARIG Lab File Sorting | Ongoing | [Workflow overview](#05--arig-lab-file-sorting) |
 
 ```mermaid
 flowchart LR
@@ -30,7 +30,8 @@ flowchart LR
     H --> D["02 · The Digital Amanuensis"]
     H --> B["03 · Budget Workflow"]
     A --> M["04 · The Maltese Index"]
-    A --> S["05 · The Seminalis Incident"]
+    E --> S["05 · ARIG Lab File Sorting"]
+    H --> S
     classDef owner fill:#15394a,color:#ffffff,stroke:#15394a
     classDef direction fill:#177973,color:#ffffff,stroke:#103b42
     classDef project fill:#f4c36d,color:#103b42,stroke:#b58031
@@ -127,13 +128,11 @@ How do you find one small dog across 134 conversation threads? I combined image 
 
 [Emily in Frame](https://github.com/oleksandraponomarenko/the-maltese-index/blob/main/assets/emily-in-frame.png) shows the first search. [The follow-up](https://github.com/oleksandraponomarenko/the-maltese-index#what-the-second-search-found) explains why I looked beyond the detector’s shortlist.
 
-## 05 · The Seminalis Incident
+## 05 · ARIG Lab File Sorting
 
-[One jacket.](https://github.com/oleksandraponomarenko/the-seminalis-incident) Six months of persistent perfume. A surprisingly good reason to define a stopping rule.
+Which files can an agent move safely, and which ones need my review? I designed a workflow for an initial archive migration and for new files arriving in a single inbox.
 
-After partial treatment, rinsing, and airing, I found the scent acceptable and stopped the study. The observation answered my practical question. It could tell me neither how much fragrance remained nor which step made the difference.
-
-*Study completed in November 2026. Sample size: one jacket.*
+I define the sorting rules and decide ambiguous cases. The agent records each proposed move, its destination and the reason for it. Synthetic examples show how to audit the decisions without exposing personal documents.
 
 ## Models, tools & methods
 
