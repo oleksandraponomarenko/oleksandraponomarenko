@@ -16,7 +16,7 @@ I define the research questions, set acceptance criteria and decide when the evi
 | 02 | [The Digital Amanuensis](https://github.com/oleksandraponomarenko/the-digital-amanuensis) | Completed study | [Live dashboard](https://oleksandraponomarenko.github.io/the-digital-amanuensis/dashboard/) · [PDF](https://github.com/oleksandraponomarenko/the-digital-amanuensis/blob/main/assets/brief-v2.pdf) |
 | 03 | [Budget Workflow](https://github.com/oleksandraponomarenko/budget-workflow) | Ongoing | [Live field guide](https://oleksandraponomarenko.github.io/budget-workflow/Field-guide.html) · [Excel workbook](https://github.com/oleksandraponomarenko/budget-workflow/blob/main/Beyond-the-Spreadsheet.xlsx) |
 | 04 | [The Maltese Index](https://github.com/oleksandraponomarenko/the-maltese-index) | Completed | [Emily in Frame](https://github.com/oleksandraponomarenko/the-maltese-index/blob/main/assets/emily-in-frame.png) |
-| 05 | ARIG Lab File Sorting | Ongoing | [Workflow overview](#05--arig-lab-file-sorting) |
+| 05 | [ARIG Lab File Sorting](https://github.com/oleksandraponomarenko/arig-lab-file-sorting) | Ongoing | [Workflow overview](#05--arig-lab-file-sorting) |
 
 ```mermaid
 flowchart LR
@@ -132,7 +132,7 @@ How do you find one small dog across 134 conversation threads? I combined image 
 
 Which files can an agent move safely, and which ones need my review? I designed a workflow for an initial archive migration and for new files arriving in a single inbox.
 
-I define the sorting rules and decide ambiguous cases. The agent records each proposed move, its destination and the reason for it. Synthetic examples show how to audit the decisions without exposing personal documents.
+I define the [sorting rules](https://github.com/oleksandraponomarenko/arig-lab-file-sorting/blob/main/SORTING_RULES.md) and decide ambiguous cases. The agent records each proposed move, its destination and the reason for it. The [Excel audit log](https://github.com/oleksandraponomarenko/arig-lab-file-sorting/blob/main/File-Sorting-Log.xlsx) uses synthetic examples to show how to check each decision without exposing personal documents.
 
 ## Models, tools & methods
 
