@@ -157,3 +157,5 @@ I apply these principles to human–agent collaboration, particularly when agent
 Additional materials available upon request.
 
 © 2026 Oleksandra Ponomarenko. All rights reserved.
+
+All research and projects presented here are undertaken in a personal capacity and do not represent my employer.
